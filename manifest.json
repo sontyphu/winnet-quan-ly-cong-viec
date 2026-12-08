@@ -1,0 +1,17 @@
+{
+  "name": "Winnet - Quản lý công việc",
+  "short_name": "Winnet việc",
+  "description": "App quản lý công việc nội bộ của Winnet Pro",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f8f6",
+  "theme_color": "#0b3d33",
+  "lang": "vi",
+  "icons": [
+    { "src": "bieu-tuong/bieu-tuong-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "bieu-tuong/bieu-tuong-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "bieu-tuong/bieu-tuong-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
