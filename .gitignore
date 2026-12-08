@@ -1,0 +1,22 @@
+# Giữ lại trên máy, không đưa lên kho công khai
+
+# Có đường dẫn bảng tính và mã web app
+noi-google-sheet.md
+
+# Trang và mã chỉ dùng để kiểm, không thuộc app thật
+kiem.html
+js/kiem.js
+kiem-thu.md
+
+# Hồ sơ làm app, có tên người thật và tên khách
+yeu-cau.md
+dinh-hinh.md
+dinh-hinh.html
+ke-hoach.md
+tien-do.md
+gu-giao-dien.md
+apps-script.gs
+
+# Ảnh chụp màn hình lúc kiểm
+anh-kiem-thu/
+anh-giao-dien/
